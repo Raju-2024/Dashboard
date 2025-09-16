@@ -1,0 +1,26 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "CSPM Executive Dashboard",
+      "widgets": [
+        { "id": 101, "title": "Widget 1", "text": "Random text", "include": true },
+        { "id": 102, "title": "Widget 2", "text": "Another text", "include": true }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Another Category",
+      "widgets": [
+        { "id": 201, "title": "Widget A", "text": "Demo widget", "include": true }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Car Category",
+      "widgets": [
+        { "id": 301, "title": "Widget A", "text": "Demo widget", "include": true }
+      ]
+    }
+  ]
+}
